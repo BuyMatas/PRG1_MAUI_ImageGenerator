@@ -20,7 +20,7 @@
 
             <Button 
                 Text="Next" 
-                Clicked="RandomBild"
+                Clicked="BildButton"
                     />
 
         </VerticalStackLayout>
