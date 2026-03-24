@@ -60,6 +60,35 @@
 	</ItemGroup>
 
 	<ItemGroup>
+	  <None Remove="bilder\Ai.jpg" />
+	  <None Remove="bilder\beach.jpg" />
+	  <None Remove="bilder\exitdoor.jpg" />
+	  <None Remove="bilder\kidipad.jpg" />
+	  <None Remove="bilder\kiwi.jpg" />
+	  <None Remove="bilder\lbs.jpg" />
+	  <None Remove="bilder\manai.jpg" />
+	  <None Remove="bilder\papper.jpg" />
+	  <None Remove="bilder\stol.jpg" />
+	  <None Remove="bilder\table.jpg" />
+	</ItemGroup>
+
+	<ItemGroup>
+	  <MauiImage Include="bilder\ai.jpg" />
+	  <MauiImage Include="bilder\kidipad.jpg" />
+	  <MauiImage Include="bilder\manai.jpg" />
+	</ItemGroup>
+
+	<ItemGroup>
+	  <MauiImage Include="bilder\beach.jpg" />
+	  <MauiImage Include="bilder\exitdoor.jpg" />
+	  <MauiImage Include="bilder\kiwi.jpg" />
+	  <MauiImage Include="bilder\lbs.jpg" />
+	  <MauiImage Include="bilder\papper.jpg" />
+	  <MauiImage Include="bilder\stol.jpg" />
+	  <MauiImage Include="bilder\table.jpg" />
+	</ItemGroup>
+
+	<ItemGroup>
 		<PackageReference Include="Microsoft.Maui.Controls" Version="$(MauiVersion)" />
 		<PackageReference Include="Microsoft.Extensions.Logging.Debug" Version="9.0.5" />
 	</ItemGroup>

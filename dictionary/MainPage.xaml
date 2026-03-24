@@ -3,27 +3,23 @@
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              x:Class="dictionary.MainPage">
 
-    <ScrollView>
-        <VerticalStackLayout
-            Padding="10"
-            Spacing="20">
-            <Frame
-                HeightRequest="500"
-                BackgroundColor="#222"
-                WidthRequest="400">
+    <VerticalStackLayout Padding="10" Spacing="10">
 
-                <Image 
-                    x:Name="Bild" 
-                    Aspect="AspectFill"
-                       />
-            </Frame>
+        <Frame HeightRequest="500"
+               BackgroundColor="#222"
+               WidthRequest="400"
+               IsClippedToBounds="True">
+            <Image Source="{Binding ValdBild.Bild}" 
+                   Aspect="AspectFill" />
+        </Frame>
 
-            <Button 
-                Text="Next" 
-                Clicked="BildButton"
-                    />
+        <Label Text="{Binding ValdBild.Beskrivning}"
+               TextColor="White"
+               HorizontalOptions="Center" />
 
-        </VerticalStackLayout>
-    </ScrollView>
+        <Button Text="Next" 
+                Clicked="OnSlumpaBildClicked" 
+                Margin ="0"/>
 
+    </VerticalStackLayout>
 </ContentPage>
